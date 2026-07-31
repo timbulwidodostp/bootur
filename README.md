@@ -1,6 +1,8 @@
 # bootur
 Bootstrap unit root tests for single series, multiple series and panels Use bootur With STATA 19
 
+https://www.youtube.com/watch?v=VwgPnv-dLQM
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
